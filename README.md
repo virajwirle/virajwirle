@@ -1,9 +1,8 @@
 # About
 
-Aspiring AI Engineer building production-ready applications at the intersection of GenAI, Agentic AI, and full-stack engineering. Experienced with LangChain, LangGraph, RAG, FastAPI, ChromaDB, Whisper, and React. Passionate about building intelligent, scalable AI systems that turn ideas into real-world products.
+Aspiring AI Engineer focused on building intelligent applications at the intersection of Generative AI, RAG, and backend engineering. Experienced in Python, LangChain, FastAPI, ChromaDB, PyTorch, and React, with hands-on experience developing AI-powered applications, semantic retrieval pipelines, and multi-agent research workflows.
 
-Currently pursuing Electronics & Telecommunication Engineering at Vidyalankar Institute of Technology, Mumbai. Interested in Retrieval-Augmented Generation, Multi-Agent Systems, cloud-native AI deployment, and the engineering challenges behind scalable AI products.
-
+Currently pursuing Electronics & Telecommunication Engineering at Vidyalankar Institute of Technology, Mumbai. Interested in building scalable AI solutions, improving LLM-powered systems.
 ---
 ```
 
@@ -22,17 +21,16 @@ AI-powered meeting intelligence platform for YouTube videos and meeting recordin
 * Built full-stack features including authentication, meeting history, chat history, and dark mode
 * Tech: FastAPI, React, LangChain, Whisper, Mistral, ChromaDB, SQLite
 
-### Multi-Agent Research Automation System
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-blue)](https://github.com/virajwirle/multi-agent-research-project)
+###AgriPredict – Multi-Crop Disease Detection and Advisory
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-blue)](https://github.com/AgriPredict)
 
-
-Autonomous research assistant that searches, reads, writes, and critiques reports.
-
-* Built Search → Reader → Writer → Critic workflow
-* Integrated Tavily Search API and BeautifulSoup for web research
-* Added PDF, DOCX, and Markdown export
-* Tech: Python, LangChain, Mistral, Streamlit
-
+AI-powered agricultural application for detecting crop diseases and providing actionable disease insights.
+- Developed a multi-crop disease classification system for apple, maize, and grapes using deep learning.
+- Implemented a hybrid ResNet50–Vision Transformer (ViT) model for image-based disease detection.
+- Built a FastAPI backend and React frontend for image uploads and disease predictions.
+- Integrated PostgreSQL and Supabase for application data and image storage.
+- Added Out-of-Distribution (OOD) detection to identify unsupported or uncertain inputs.
+Tech: Python, PyTorch, ResNet50, Vision Transformer, FastAPI, React, PostgreSQL, Supabase.
 ---
 
 ```
